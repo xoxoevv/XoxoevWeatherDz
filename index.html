@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <p id="clock"></p>
+
+    <!-- <select id="city"></select>
+
+    <input type="text" id="search"> -->
+
+    <input id="search" list="citiesList" placeholder="Введите город">
+
+    <datalist id="citiesList"></datalist>
+
+    <button id="loadWeather">Показать погоду</button>
+
+    <p id="message"></p>
+
+    <div id="weather" hidden>
+        <h2 id="cityName"></h2>
+
+        <p id="description"></p>
+        <p id="temperature"></p>
+        <p id="feelsLike"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+    </div>
+
+    <h2>Сравнение городов для рыбалки</h2>
+    <input id="compareCity1" placeholder="Город 1">
+    <input id="compareCity2" placeholder="Город 2">
+    <input id="compareCity3" placeholder="Город 3">
+    <button id="compareBtn">Сравнить</button>
+    <p id="compareMessage"></p>
+    <div id="compareResult"></div>
+
+    
+
+    <h2>Прогноз на 7 дней</h2>
+    <div id="forecast"></div>
+</body>
+</html>
